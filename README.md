@@ -26,4 +26,5 @@ An end-to-end data analytics project built on the Microsoft **AdventureWorks2019
 * `sql/01_create_sales_view.sql` — Production-ready SQL View (`dbo.vw_SalesAnalytics`) flattening 6 normalized tables for BI consumption.
 * `sql/02_sales_channel_and_products.sql` — Channel performance, dead-stock audit (`LEFT JOIN` / `NOT EXISTS`), and top SKU per category.
 * `sql/03_customer_retention_and_yoy.sql` — B2C customer retention segmentation, Month-over-Month growth (`LAG`), and YTD running totals.
+* * `sql/04_operations_and_reorder_cycle.sql` — Territory shipping fulfillment times (`DATEDIFF`), product margin audit (`COALESCE`), and B2C repeat-order intervals (`LAG`).
 * `dashboards/` — Native `.xlsx` and `.pbix` workbook files connected to local SQL Server.
